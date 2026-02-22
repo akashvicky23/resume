@@ -1,0 +1,17 @@
+Websites
+
+Model website - https://www.seanhalpin.xyz/
+
+change bg color CSS - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-color
+                      https://colorhunt.co/
+
+color css - https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/named-color
+            https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-style
+
+browser default css - https://www.w3schools.com/cssref/css_default_values.php
+                        search - hr
+
+devdocs - https://devdocs.io/css/height
+
+
+
