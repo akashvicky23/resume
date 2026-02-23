@@ -14,4 +14,9 @@ browser default css - https://www.w3schools.com/cssref/css_default_values.php
 devdocs - https://devdocs.io/css/height
 
 
+css - selector { property: value;}
+        selector - who?
+        property - what?
+        value    - how?
+
 

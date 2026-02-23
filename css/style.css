@@ -1,0 +1,46 @@
+body{
+    background-color: powderblue;
+}
+hr{
+    border-style: none;
+    border-top-style: dotted;
+    border-color: grey;
+    border-width: 5px;
+    width: 5%;
+}
+      
+/*************************** Tag SELECTOR ************************/
+
+
+h1{
+    color: #8b008b;
+}
+h3{
+    color: #8b008b;
+}
+
+img:hover{
+    background-color: gold;
+}
+
+/*************************** CLASS SELECTOR ************************/
+.bike{
+    background-color:green;
+}
+
+.bulb{
+    background-color: pink;
+
+}
+
+.circular{
+    border-radius: 100%;
+}
+
+/*************************** ID SELECTOR ************************/
+#habbit1{
+    color: red;
+}
+
+
+
