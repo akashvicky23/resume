@@ -3,7 +3,7 @@ const { useEffect, useMemo, useState } = React;
 const API_BASE = "http://127.0.0.1:5000/api";
 
 const TEMPLATE_CONFIG = {
-    resumeUrl: "file:///C:/Users/Akash.Ravi/Downloads/Akash%20R%20(1).pdf",
+    resumeUrl: "/Files/Akash_R.pdf",
     services: [
         {
             title: "Backend Development",
@@ -27,10 +27,10 @@ const fallback = {
         summary:
             "Software Engineer focused on scalable Python systems, API development, and performance-first delivery.",
         email: "akashvicky23@gmail.com",
-        phone: "+91 7448449874",
+        phone: "+91 9876543210",
         location: "Chennai, India",
         github: "https://github.com/akashvicky23",
-        linkedin: "https://www.linkedin.com/in/akash-ravi/",
+        linkedin: "https://www.linkedin.com/in/akashvicky23/",
         education: [
             {
                 institution: "Sri Venkateswara College of Engineering and Technology",
@@ -345,7 +345,7 @@ function App() {
                     <div className="project-grid">
                         {data.projects.map((project) => (
                             <article key={project.title} className="project-card card interactive-card">
-                                <h3>{project.title}</h3>
+                                <h2>{project.title.toUpperCase()}</h2>
                                 <p>{project.description}</p>
                                 <p className="meta">Impact: {project.impact}</p>
                                 <ul className="pill-list">
@@ -383,7 +383,7 @@ function App() {
 
             <footer>
                 <div className="container">
-                    <small>Resume template powered by React + Python Flask backend</small>
+                    <small>© 2026 AKASH R. All Rights Reserved</small>
                 </div>
             </footer>
 

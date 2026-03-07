@@ -32,7 +32,7 @@ A modern, recruiter-focused resume portfolio with animated UI and Python backend
 ### 1) Start backend
 
 ```powershell
-cd "c:\Program Files\Project\AK\resume"
+cd "\\resume"
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -46,7 +46,7 @@ Backend URL: `http://127.0.0.1:5000`
 Open a second terminal:
 
 ```powershell
-cd "c:\Program Files\Project\AK\resume"
+cd "\resume"
 python -m http.server 5500
 ```
 
